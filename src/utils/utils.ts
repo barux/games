@@ -40,14 +40,12 @@ const websites: Array<Website> = [
     new Website("Bingo", "https://playfootball.games/football-bingo/daily", GameType.SPORT),
 
     new Website("AniGuessr", "https://aniguessr.com", GameType.MISC),
+    new Website("Fermi", "https://fermi.gg/", GameType.MISC),
 
     new Website("GuessThe.Game", "https://guessthe.game", GameType.GAMES),
     new Website("Gamedle", "https://www.gamedle.wtf", GameType.GAMES),
     new Website("Rankdle", "https://rankdle.com", GameType.GAMES),
-    new Website("F1 Guess", "https://f1.barux.dev/", GameType.GAMES),
-    new Website("Fermi", "https://fermi.gg/", GameType.GAMES),
-    new Website("JungleGuessr", "https://jungleguessr.gg", GameType.GAMES),
-    new Website("Champdle", "https://www.champdle.com/", GameType.GAMES),
+    new Website("TargonClimb", "https://targonclimb.com/", GameType.GAMES),
 ];
 
 const legacyWebsites: Array<Website> = [
@@ -76,6 +74,9 @@ const legacyWebsites: Array<Website> = [
     new Website("Symble", "https://www.symble.app", GameType.WORDS),
     new Website("Pixletters", "https://pixletters.com", GameType.WORDS),
 
+    new Website("F1 Guess", "https://f1.barux.dev/", GameType.GAMES),
+    new Website("JungleGuessr", "https://jungleguessr.gg", GameType.GAMES),
+    new Website("Champdle", "https://www.champdle.com/", GameType.GAMES),
     new Website("Isaacle", "https://isaacle.net", GameType.GAMES),
     new Website("GameGuessr", "https://gameguessr.io/en/modes", GameType.GAMES),
     new Website("Loldle", "https://loldle.net", GameType.GAMES),
